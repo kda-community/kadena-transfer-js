@@ -24,6 +24,6 @@
   "license": "MIT",
   "dependencies": {
     "@ledgerhq/hw-transport-webhid": "^6.7.0",
-    "@webpack-cli/generators": "^2.4.0"
+    "@webpack-cli/generators": "^2.5.0"
   }
 }
